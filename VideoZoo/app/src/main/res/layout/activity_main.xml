@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:layout_margin="5dp"
+    >
+    <!--Show-->
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="209dp"
+        android:src="@drawable/cover_header" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            >
+
+            <!--Album#1 staart-->
+            <LinearLayout
+                android:id="@+id/Lay1"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_b"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Good Sign and Bad Sign of Death | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="কিভাবে বুঝব যে, কারো মৃত্যুটি ভালো ছিল নাকি খারাপ ছিল? “মৃত্যু” শিরোনামের এই আলোচনাটিতে, খুব সংক্ষেপে এ বিষয়ে আলোকপাত করা হয়েছে। নিজে শুনুন এবং প্রিয়জনদের সাথে শেয়ার করুন।"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#1 End-->
+
+            <!--Album#2 staart-->
+            <LinearLayout
+                android:id="@+id/Lay2"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_c"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Is Seafood Halal or Haram? | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="সামুদ্রিক প্রাণী খাওয়া হালাল নাকি হারাম? মিজানুর রহমান আজহারি I
+আল্লাহ তায়ালা আমাদের সবাইকে ইসলাম ভালোভাবে বুঝার এবং মানার তাওফিক দান করুন। আমীন "
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#2 End-->
+
+            <!--Album#3 staart-->
+            <LinearLayout
+                android:id="@+id/Lay3"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_a"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="স্বামী মারা গেলে স্ত্রীর করণীয় ও বর্জনীয় | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="বিধবা নারীর শোক পালন:  ইসলামে বিধবা নারীর শোক পালনের পদ্ধতি, স্বামী মারা গেলে স্ত্রীর করণীয় ও বর্জনীয় কি কি? Do listen  Share the Khayr."
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#3 End-->
+            <!--Album#4 Start-->
+            <LinearLayout
+                android:id="@+id/Lay4"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_d"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Good Sign and Bad Sign of Death | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="কিভাবে বুঝব যে, কারো মৃত্যুটি ভালো ছিল নাকি খারাপ ছিল? “মৃত্যু” শিরোনামের এই আলোচনাটিতে, খুব সংক্ষেপে এ বিষয়ে আলোকপাত করা হয়েছে। নিজে শুনুন এবং প্রিয়জনদের সাথে শেয়ার করুন।"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#4 End-->
+
+            <!--Album#5 staart-->
+            <LinearLayout
+                android:id="@+id/Lay5"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_c"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Is Seafood Halal or Haram? | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="সামুদ্রিক প্রাণী খাওয়া হালাল নাকি হারাম? মিজানুর রহমান আজহারি I
+আল্লাহ তায়ালা আমাদের সবাইকে ইসলাম ভালোভাবে বুঝার এবং মানার তাওফিক দান করুন। আমীন "
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#5 End-->
+
+            <!--Album#6 staart-->
+            <LinearLayout
+                android:id="@+id/Lay6"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:orientation="horizontal"
+                android:background="@drawable/custom_bg"
+                android:layout_marginTop="2dp"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/album_a"
+                    android:scaleType="center"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="স্বামী মারা গেলে স্ত্রীর করণীয় ও বর্জনীয় | Know your answer"
+                        android:textSize="15sp"
+                        android:textColor="#ffffff"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="বিধবা নারীর শোক পালন:  ইসলামে বিধবা নারীর শোক পালনের পদ্ধতি, স্বামী মারা গেলে স্ত্রীর করণীয় ও বর্জনীয় কি কি? Do listen  Share the Khayr."
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        android:maxLines="3"
+                        />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Duration: 11:54"
+                        android:textStyle="italic"
+                        android:textSize="13sp"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#ffffff"
+                        />
+
+                </LinearLayout>
+            </LinearLayout>
+            <!--Album#6 End-->
+
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
